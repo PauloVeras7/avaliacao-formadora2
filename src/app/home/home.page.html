@@ -1,20 +1,23 @@
-<ion-header [translucent]="true">
-  <ion-toolbar>
-    <ion-title>
-      Blank
-    </ion-title>
-  </ion-toolbar>
-</ion-header>
+<ion-content [fullscreen]="true" class="conteiner">
 
-<ion-content [fullscreen]="true">
-  <ion-header collapse="condense">
-    <ion-toolbar>
-      <ion-title size="large">Blank</ion-title>
-    </ion-toolbar>
-  </ion-header>
+  <div class="content-wrapper">
 
-  <div id="container">
-    <strong>Ready to create an app?</strong>
-    <p>Start with Ionic <a target="_blank" rel="noopener noreferrer" href="https://ionicframework.com/docs/components">UI Components</a></p>
+    <ion-card class="profile-card">
+      <img alt="Foto" src="assets/foto.jpg" />
+
+      <ion-card-header>
+        <ion-card-title>Paulo Henrique Veras Alves</ion-card-title>
+        <ion-card-subtitle>ADS0301M</ion-card-subtitle>
+        <ion-card-subtitle>Bonsucesso</ion-card-subtitle>
+        <ion-card-subtitle>Manhã</ion-card-subtitle>
+      </ion-card-header>
+
+    </ion-card>
+
+    <ion-button (click) = "navegarParaColor()"  class="btn-perfil" expand="block" fill="outline" shape="round">
+      Tela 2
+    </ion-button>
+
   </div>
+
 </ion-content>
